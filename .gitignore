@@ -39,3 +39,16 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+.vercel
+
+node_modules/
+.expo/
+dist/
+web-build/
+.env
+.env.*
+!.env.example
+*firebase-adminsdk*.json
+
+google-services.json
